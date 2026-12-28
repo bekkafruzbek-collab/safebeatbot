@@ -10,7 +10,7 @@ from aiogram.types import FSInputFile, Message
 import requests
 
 # Yangi Bot Tokeningizni shu yerga yozing
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("9149851939:AAEEW7uqfspRVNt8y64PtEmnBqQMDYHjKDE")
 # Ixtiyoriy: Google Safe Browsing API kaliti (bo'lsa qo'ying, bo'lmasa bo'sh qoldiring)
 SAFE_BROWSING_API_KEY = ""
 
