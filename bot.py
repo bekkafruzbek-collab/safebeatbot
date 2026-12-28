@@ -11,14 +11,11 @@ import requests
 
 # Yangi Bot Tokeningizni shu yerga yozing
 TOKEN = os.getenv("BOT_TOKEN")
-
 # Ixtiyoriy: Google Safe Browsing API kaliti (bo'lsa qo'ying, bo'lmasa bo'sh qoldiring)
 SAFE_BROWSING_API_KEY = ""
 
 bot = Bot(token=TOKEN)
-dp = Dispatcher()
 DATABASE_URL = os.getenv("DATABASE_URL")
-
 
 def get_conn():
   if not DATABASE_URL:
