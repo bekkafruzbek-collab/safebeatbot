@@ -15,6 +15,7 @@ TOKEN ="9149851939:AAEEW7uqfspRVNt8y64PtEmnBqQMDYHjKDE"
 SAFE_BROWSING_API_KEY = ""
 
 bot = Bot(token=TOKEN)
+dp = Dispatcher()
 DATABASE_URL = "postgresql://safebeatbot_db_user:I5iejZWz6Qwe9lk0lBvKVJ9kuF3jY5HW@dpg-dcpa7ami0phs73cb471g-a/safebeatbot_db"
 
 def get_conn():
